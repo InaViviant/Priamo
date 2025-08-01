@@ -1,4 +1,4 @@
-   // Smooth scrolling
+ // Desplazamiento suave
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
@@ -8,7 +8,7 @@
             });
         });
 
-        // Intersection Observer for animations
+        // Activar animaciones
         const observerOptions = {
             threshold: 0.1,
             rootMargin: '0px 0px -50px 0px'
@@ -26,14 +26,14 @@
             observer.observe(card);
         });
 
-        // Contact function
+        // Función de contacto
         function contactar(modelo) {
             const mensaje = `Hola! Me interesa consultar sobre la ${modelo}. ¿Podrían darme más información sobre disponibilidad y envío?`;
-            const whatsappUrl = `https://wa.me/5491123456789?text=${encodeURIComponent(mensaje)}`;
+            const whatsappUrl = `https://wa.me/5493489621966?text=${encodeURIComponent(mensaje)}`;
             window.open(whatsappUrl, '_blank');
         }
 
-        // Load the uploaded logo image
+        // Carga del logo
         window.addEventListener('DOMContentLoaded', async function() {
             try {
                 const logoImg = document.getElementById('logo-image');
@@ -44,7 +44,7 @@
                     logoImg.src = imageUrl;
                 }
             } catch (error) {
-                // If file reading fails, keep the placeholder
+                // Error de logo
                 console.log('Logo file not found, using placeholder');
             }
         });
@@ -57,12 +57,3 @@
                 this.style.transform = 'translateY(0) scale(1) rotate(0deg)';
             });
         });
-
-        // Parallax effect for hero section (removed to fix z-index issue)
-        // window.addEventListener('scroll', () => {
-        //     const scrolled = window.pageYOffset;
-        //     const hero = document.querySelector('.hero');
-        //     if (hero) {
-        //         hero.style.transform = `translateY(${scrolled * 0.5}px)`;
-        //     }
-        // });
